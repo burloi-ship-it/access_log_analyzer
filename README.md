@@ -78,13 +78,5 @@ You added student: John Doe | Discipline: Mathematics | Score: 9
 
 ---
 
-## 🤝 Contact & Portfolio
-
-Created by **[Your Name]** – feel free to reach out or check out my other projects!
-
-* **GitHub:** [@your-username](https://github.com/your-username)
-* **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/your-profile)
-=======
-# access_log_analyzer
-Simple access log analyzer
+⭐ If you found this project useful, consider giving it a star!
 
