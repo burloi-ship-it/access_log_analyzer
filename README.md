@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🎓 Student Grade & Academic Report Manager
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white)
@@ -88,4 +87,4 @@ Created by **[Your Name]** – feel free to reach out or check out my other proj
 =======
 # access_log_analyzer
 Simple access log analyzer
->>>>>>> cc705d2df1d521e078dafc1d8ff6bb9c4017e274
+
